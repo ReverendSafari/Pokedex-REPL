@@ -1,0 +1,8 @@
+#Node modules
+/node_modules
+
+#repl log 
+src/repl.log
+
+#nvm
+.nvmrc
